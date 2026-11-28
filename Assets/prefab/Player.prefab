@@ -261,7 +261,6 @@ GameObject:
   - component: {fileID: 4831677792858337530}
   - component: {fileID: 6453437894757663809}
   - component: {fileID: 4993233793372473178}
-  - component: {fileID: 9021669481541591278}
   m_Layer: 7
   m_Name: Player
   m_TagString: Player
@@ -378,109 +377,12 @@ MonoBehaviour:
   flashDuration: 0.4
   idleCam: {x: 0.029, y: -0.26, z: 0.241}
   activeCam: {x: 0.01, y: -0.12, z: 0.35}
-  Audio: {fileID: 9021669481541591278}
+  Audio: {fileID: 0}
   FlashSound: {fileID: 8300000, guid: 5b822eaf6b2816c41a31c09b248622e0, type: 3}
   StepSound: {fileID: 8300000, guid: 7532bbbf9796110409519951691f27e9, type: 3}
   jsSound: {fileID: 8300000, guid: 4687ddfb3663e7447aab544720ec11b4, type: 3}
   animLocked: 0
   fireDelay: 1.5
---- !u!82 &9021669481541591278
-AudioSource:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2062453684382306504}
-  m_Enabled: 1
-  serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
-  m_Volume: 1
-  m_Pitch: 1
-  Loop: 0
-  Mute: 0
-  Spatialize: 0
-  SpatializePostEffects: 0
-  Priority: 128
-  DopplerLevel: 1
-  MinDistance: 1
-  MaxDistance: 500
-  Pan2D: 0
-  rolloffMode: 0
-  BypassEffects: 0
-  BypassListenerEffects: 0
-  BypassReverbZones: 0
-  rolloffCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 1
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  panLevelCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  spreadCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  reverbZoneMixCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
 --- !u!1 &2340811511487881793
 GameObject:
   m_ObjectHideFlags: 0
@@ -491,9 +393,9 @@ GameObject:
   m_Component:
   - component: {fileID: 2994019392663673641}
   - component: {fileID: 1133104061112221951}
-  - component: {fileID: 3369223487322678283}
   - component: {fileID: 8740953961466384736}
   - component: {fileID: 422525639092265711}
+  - component: {fileID: 1518639461066442246}
   m_Layer: 7
   m_Name: Camera
   m_TagString: Untagged
@@ -573,14 +475,6 @@ Camera:
   m_OcclusionCulling: 1
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
---- !u!81 &3369223487322678283
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2340811511487881793}
-  m_Enabled: 1
 --- !u!114 &8740953961466384736
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -653,6 +547,20 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 112
   m_CollisionDetection: 0
+--- !u!114 &1518639461066442246
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2340811511487881793}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  nonRigidbodyVelocity: 0
+  attenuationObject: {fileID: 0}
 --- !u!1 &2993372585263369478
 GameObject:
   m_ObjectHideFlags: 0

@@ -987,11 +987,34 @@ PrefabInstance:
       propertyPath: m_Volume
       value: 0.648
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 3369223487322678283, guid: 455d35e355315744d94b5c07015ede80, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2340811511487881793, guid: 455d35e355315744d94b5c07015ede80, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 378782729}
   m_SourcePrefab: {fileID: 100100000, guid: 455d35e355315744d94b5c07015ede80, type: 3}
+--- !u!1 &378782728 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2340811511487881793, guid: 455d35e355315744d94b5c07015ede80, type: 3}
+  m_PrefabInstance: {fileID: 378782727}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &378782729
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 378782728}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  nonRigidbodyVelocity: 0
+  attenuationObject: {fileID: 0}
 --- !u!1 &393170730
 GameObject:
   m_ObjectHideFlags: 0
