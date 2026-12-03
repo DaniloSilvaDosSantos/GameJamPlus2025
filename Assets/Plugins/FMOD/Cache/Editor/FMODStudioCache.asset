@@ -65,7 +65,7 @@ MonoBehaviour:
   Path: FMOD/Desktop/Sounds.bank
   Name: Sounds
   StudioPath: bank:/Sounds
-  lastModified: 639314090991535354
+  lastModified: 639319014742916453
   FileSizes: []
   Exists: 1
 --- !u!114 &-1509728411791281692
@@ -83,7 +83,7 @@ MonoBehaviour:
   Path: FMOD/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639314090964353610
+  lastModified: 639319014742500654
   FileSizes:
   - Name: 
     Value: 1142
@@ -115,7 +115,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -1509728411791281692}
   cacheVersion: 131861
-  cacheTime: 639314090991535354
+  cacheTime: 639319014742916453
   SerializableEventsDict:
   - key: event:/OneShots/Porta
     index: 0
@@ -167,7 +167,7 @@ MonoBehaviour:
   Path: FMOD/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639314090964323355
+  lastModified: 639319014742481682
   FileSizes: []
   Exists: 1
 --- !u!114 &5302553542261057133
