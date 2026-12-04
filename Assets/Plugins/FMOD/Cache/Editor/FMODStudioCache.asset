@@ -121,7 +121,7 @@ MonoBehaviour:
   Path: FMOD/Desktop/Ambiente.bank
   Name: Ambiente
   StudioPath: bank:/Ambiente
-  lastModified: 639319915036714905
+  lastModified: 639319979274639178
   FileSizes: []
   Exists: 1
 --- !u!114 &-4605411016552114656
@@ -139,7 +139,7 @@ MonoBehaviour:
   Path: FMOD/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639319915036785132
+  lastModified: 639319979274722015
   FileSizes:
   - Name: 
     Value: 1232
@@ -250,7 +250,7 @@ MonoBehaviour:
   Path: FMOD/Desktop/OneShots.bank
   Name: OneShots
   StudioPath: bank:/OneShots
-  lastModified: 639319915039534874
+  lastModified: 639319979274860219
   FileSizes: []
   Exists: 1
 --- !u!114 &11400000
@@ -282,7 +282,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -4605411016552114656}
   cacheVersion: 131861
-  cacheTime: 639319915039534874
+  cacheTime: 639319979274860219
   SerializableEventsDict:
   - key: event:/OneShots/Porta
     index: 0
@@ -358,7 +358,7 @@ MonoBehaviour:
   Path: FMOD/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639319915036760031
+  lastModified: 639319014742481682
   FileSizes: []
   Exists: 1
 --- !u!114 &3008842580029922382
@@ -477,7 +477,7 @@ MonoBehaviour:
   Path: FMOD/Desktop/Musica.bank
   Name: Musica
   StudioPath: bank:/Musica
-  lastModified: 639319915038811425
+  lastModified: 639319979274804001
   FileSizes: []
   Exists: 1
 --- !u!114 &7865692746336726059
