@@ -61,10 +61,15 @@ public class PlayerControl : MonoBehaviour
     [SerializeField] private Vector3 activeCam = new Vector3(0.029f, 0.26f, 0.241f);
 
     [Header("Audios")]
-    [SerializeField] private AudioSource Audio;
+    //[SerializeField] private AudioSource Audio;
     [SerializeField] private AudioClip FlashSound;
     [SerializeField] private AudioClip StepSound;
     [SerializeField] private AudioClip jsSound;
+
+    [Header("Footsteps")]
+    [SerializeField] private PlayerFootstepSystem footstepSystem;
+
+    private bool isGrounded;
 
 
     // Helpers do movimento
@@ -84,6 +89,11 @@ public class PlayerControl : MonoBehaviour
         //InvokeRepeating("RefreshViewBobTarget", 0.05f, 0.05f);
 
         startCamPos = Camera.localPosition;
+
+        if (footstepSystem == null)
+        {
+            footstepSystem = GetComponent<PlayerFootstepSystem>();
+        }
     }
 
     void Update()
@@ -107,6 +117,15 @@ public class PlayerControl : MonoBehaviour
 
         CheckGrounded();
 
+        if (footstepSystem != null)
+        {
+            footstepSystem.Tick(
+                RB.position,
+                isGrounded,
+                MoveAngle.sqrMagnitude > 0.01f
+            );
+        }
+
         HandleMovement();
     }
 
@@ -127,6 +146,11 @@ public class PlayerControl : MonoBehaviour
     private void OnDisable()
     {
         InputActions.FindActionMap("Player").Disable();
+
+        if (footstepSystem != null)
+        {
+            footstepSystem.ResetTracking();
+        }
     }
 
     void MouseRemoval()
@@ -148,23 +172,41 @@ public class PlayerControl : MonoBehaviour
     void CheckGrounded()
     {
         bool grounded = false;
-        Collider[] hitColliders = Physics.OverlapSphere(transform.position - transform.up*.3f, 0.3f, Default);
+
+        Collider[] hitColliders = Physics.OverlapSphere(
+            transform.position - transform.up * .3f,
+            0.3f,
+            Default
+        );
+
         foreach (var collider in hitColliders)
         {
             if (collider != transform.GetComponent<Collider>())
             {
-                RB.linearVelocity += transform.up * -1f * Time.deltaTime;
+                RB.linearVelocity +=
+                    transform.up * -1f * Time.deltaTime;
+
                 grounded = true;
             }
         }
 
+        isGrounded = grounded;
+
         if (MoveAngle.magnitude > 0.5f)
         {
-            Vector3 obsPos = transform.position + ((transform.forward * MoveAngle.y * 0.3f) - (transform.up * 0.2f) + (transform.right * MoveAngle.x * 0.3f));
+            Vector3 obsPos = transform.position +
+                ((transform.forward * MoveAngle.y * 0.3f) -
+                (transform.up * 0.2f) +
+                (transform.right * MoveAngle.x * 0.3f));
 
             bool hasledge = false;
 
-            hitColliders = Physics.OverlapSphere(obsPos, 0.2f, Default);
+            hitColliders = Physics.OverlapSphere(
+                obsPos,
+                0.2f,
+                Default
+            );
+
             foreach (var collider in hitColliders)
             {
                 if (collider != transform.GetComponent<Collider>())
@@ -177,7 +219,13 @@ public class PlayerControl : MonoBehaviour
             if (hasledge)
             {
                 bool hasWall = false;
-                hitColliders = Physics.OverlapSphere(obsPos + (transform.up * 0.6f), 0.3f, Default);
+
+                hitColliders = Physics.OverlapSphere(
+                    obsPos + (transform.up * 0.6f),
+                    0.3f,
+                    Default
+                );
+
                 foreach (var collider in hitColliders)
                 {
                     if (collider != transform.GetComponent<Collider>())
@@ -187,19 +235,30 @@ public class PlayerControl : MonoBehaviour
                     }
                 }
 
-                if(!hasWall)
+                if (!hasWall)
                 {
                     RB.linearVelocity += transform.up * 2f * Time.deltaTime;
-                    if(RB.linearVelocity.y >2f) RB.linearVelocity = new Vector3(RB.linearVelocity.x, 2f, RB.linearVelocity.z);
+
+                    if (RB.linearVelocity.y > 2f)
+                    {
+                        RB.linearVelocity = new Vector3(
+                            RB.linearVelocity.x,
+                            2f,
+                            RB.linearVelocity.z
+                        );
+                    }
+
                     return;
                 }
             }
         }
 
-        if (grounded) return;
+        if (grounded)
+            return;
 
-        MoveAngle = new Vector2 (0f,0f);
-        RB.linearVelocity += transform.up * -20f * Time.deltaTime;
+        MoveAngle = new Vector2(0f, 0f);
+
+        RB.linearVelocity +=  transform.up * -20f * Time.deltaTime;
     }
 
 
@@ -290,11 +349,11 @@ public class PlayerControl : MonoBehaviour
         if (RB.linearVelocity.magnitude > 1f) 
         {
             shakeAmount = RB.linearVelocity.magnitude * 2;
-            if (!Audio.isPlaying)
+            /*if (!Audio.isPlaying)
             {
                 Audio.pitch = Random.Range(0.8f, 1.5f);
                 Audio.PlayOneShot(StepSound, 0.35f);
-            }
+            }*/
         }
     }
 
@@ -307,7 +366,7 @@ public class PlayerControl : MonoBehaviour
     public void Jumpscare()
     {
         animLocked = true;
-        Audio.PlayOneShot(jsSound, 1f);
+        //Audio.PlayOneShot(jsSound, 1f);
         jumpscareAnim.SetActive(true);
         jumpscareAnim.GetComponent<Animator>().SetBool("Scare", true);
     }
@@ -316,7 +375,7 @@ public class PlayerControl : MonoBehaviour
     {
         fireCoolDown = fireDelay;
 
-        Audio.PlayOneShot(FlashSound, 0.7F);
+        //Audio.PlayOneShot(FlashSound, 0.7F);
 
         Collider[] hitColliders = Physics.OverlapCapsule(SpotFlash.position, SpotFlash.position + (Camera.forward * 14f), 3f, Mobs);
         foreach (var collider in hitColliders)

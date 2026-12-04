@@ -261,6 +261,7 @@ GameObject:
   - component: {fileID: 4831677792858337530}
   - component: {fileID: 6453437894757663809}
   - component: {fileID: 4993233793372473178}
+  - component: {fileID: 1153260734041397592}
   m_Layer: 7
   m_Name: Player
   m_TagString: Player
@@ -377,12 +378,69 @@ MonoBehaviour:
   flashDuration: 0.4
   idleCam: {x: 0.029, y: -0.26, z: 0.241}
   activeCam: {x: 0.01, y: -0.12, z: 0.35}
-  Audio: {fileID: 0}
   FlashSound: {fileID: 8300000, guid: 5b822eaf6b2816c41a31c09b248622e0, type: 3}
   StepSound: {fileID: 8300000, guid: 7532bbbf9796110409519951691f27e9, type: 3}
   jsSound: {fileID: 8300000, guid: 4687ddfb3663e7447aab544720ec11b4, type: 3}
+  footstepSystem: {fileID: 0}
   animLocked: 0
   fireDelay: 1.5
+--- !u!114 &1153260734041397592
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2062453684382306504}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e26576ebde546b45917a5f7f893f03b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  footstepEvent:
+    Guid:
+      Data1: 332838173
+      Data2: 1275114786
+      Data3: 1956196795
+      Data4: 1432092704
+    Path: event:/OneShots/Passos
+  parameterName: Intensidade
+  stepInterval: 0.45
+  minMovementSpeed: 0.2
+  groundMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  raycastDistance: 1
+  playerCollider: {fileID: 4831677792858337530}
+  raycastOriginOffset: 0.02
+  dirt:
+    parameterLabel: Fraco
+    textures:
+    - {fileID: 2800000, guid: 3764593bd28f0a04f8582798a9f8b3c3, type: 3}
+    - {fileID: 2800000, guid: 16398e95a71e96649bbfb2c18d53ef7c, type: 3}
+    - {fileID: 2800000, guid: 4e2d55ae60beb7847afc09696e1cd580, type: 3}
+    - {fileID: 2800000, guid: 4e2d55ae60beb7847afc09696e1cd580, type: 3}
+    materials: []
+  snow:
+    parameterLabel: "M\xE9dio"
+    textures:
+    - {fileID: 2800000, guid: 3dbafcd4293a53947a012343a0c06616, type: 3}
+    materials: []
+  wood:
+    parameterLabel: Forte
+    textures: []
+    materials:
+    - {fileID: 5674040888027098318, guid: 70dea139aafa8734ca8426e2d1fa907f, type: 3}
+    - {fileID: -8571977999963025688, guid: a7d4637693e548442951c8e1eb0e408d, type: 3}
+    - {fileID: -8571977999963025688, guid: 1b49b1340a81cb443bbe5d839dcbb3b1, type: 3}
+    - {fileID: 2100000, guid: e619574290ec08a4db81103298138020, type: 2}
+    - {fileID: 2100000, guid: 768a66ef3180385418c6eb29cb171caa, type: 2}
+    - {fileID: 2100000, guid: 1a152bb0643c9954483d8a783a09c9a3, type: 2}
+    - {fileID: 2100000, guid: 74deffd0416ec6248959e99b782d35b3, type: 2}
+    - {fileID: 2100000, guid: f2eea5dfe1596db44b33389e6a7228f1, type: 2}
+    - {fileID: 3877357219708988418, guid: 595a9ea194f921d44bf3253fb2413e4c, type: 3}
+    - {fileID: 2100000, guid: 399572c991b517b46b34e6b8b1a9d35d, type: 2}
+  debugMode: 1
+  debugLogInterval: 1
 --- !u!1 &2340811511487881793
 GameObject:
   m_ObjectHideFlags: 0

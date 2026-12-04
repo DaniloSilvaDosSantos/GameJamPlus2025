@@ -26,6 +26,34 @@ MonoBehaviour:
   - Noite
   - Dia
   Exists: 1
+--- !u!114 &-8260254861866605149
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Musica/Trilha
+  m_EditorClassIdentifier: 
+  Path: event:/Musica/Trilha
+  Guid:
+    Data1: -498349646
+    Data2: 1126650460
+    Data3: 1865127856
+    Data4: -573066998
+  Banks:
+  - {fileID: 7246813476393699809}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 476305385238931701}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-6269311812368134111
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -49,6 +77,72 @@ MonoBehaviour:
   Type: 0
   IsGlobal: 0
   Labels: []
+  Exists: 1
+--- !u!114 &-6113597504190608034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/OneShots/Passos
+  m_EditorClassIdentifier: 
+  Path: event:/OneShots/Passos
+  Guid:
+    Data1: 332838173
+    Data2: 1275114786
+    Data3: 1956196795
+    Data4: 1432092704
+  Banks:
+  - {fileID: -157392962115417433}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -441822593456411383}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-4747629488114555414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Ambiente.bank
+  m_EditorClassIdentifier: 
+  Path: FMOD/Desktop/Ambiente.bank
+  Name: Ambiente
+  StudioPath: bank:/Ambiente
+  lastModified: 639319915036714905
+  FileSizes: []
+  Exists: 1
+--- !u!114 &-4605411016552114656
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.strings.bank
+  m_EditorClassIdentifier: 
+  Path: FMOD/Desktop/Master.strings.bank
+  Name: Master.strings
+  StudioPath: bank:/Master.strings
+  lastModified: 639319915036785132
+  FileSizes:
+  - Name: 
+    Value: 1232
   Exists: 1
 --- !u!114 &-2714536237424274254
 MonoBehaviour:
@@ -88,6 +182,77 @@ MonoBehaviour:
   - Name: 
     Value: 1142
   Exists: 1
+--- !u!114 &-1401805395744648203
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Acampamento/Tempo do dia
+  m_EditorClassIdentifier: 
+  Name: Tempo do dia
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 2050622100
+    data2: 2451386827
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - Noite
+  - Dia
+  Exists: 1
+--- !u!114 &-441822593456411383
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Passos/Intensidade
+  m_EditorClassIdentifier: 
+  Name: Intensidade
+  StudioPath: 
+  Min: 0
+  Max: 2
+  Default: 0
+  ID:
+    data1: 1728125726
+    data2: 784163477
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - Fraco
+  - "M\xE9dio"
+  - Forte
+  Exists: 1
+--- !u!114 &-157392962115417433
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/OneShots.bank
+  m_EditorClassIdentifier: 
+  Path: FMOD/Desktop/OneShots.bank
+  Name: OneShots
+  StudioPath: bank:/OneShots
+  lastModified: 639319915039534874
+  FileSizes: []
+  Exists: 1
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -101,21 +266,23 @@ MonoBehaviour:
   m_Name: FMODStudioCache
   m_EditorClassIdentifier: 
   EditorBanks:
-  - {fileID: -1509728411791281692}
-  - {fileID: 3110234354641342623}
-  - {fileID: -2714536237424274254}
+  - {fileID: -4605411016552114656}
+  - {fileID: -4747629488114555414}
+  - {fileID: 2442108712762181492}
+  - {fileID: 7246813476393699809}
+  - {fileID: -157392962115417433}
   EditorEvents:
-  - {fileID: 8535308519442332548}
-  - {fileID: 5302553542261057133}
-  - {fileID: 2405372241444903784}
-  - {fileID: 9210208633456491594}
+  - {fileID: 3008842580029922382}
+  - {fileID: -8260254861866605149}
+  - {fileID: -6113597504190608034}
+  - {fileID: 7865692746336726059}
   EditorParameters: []
   MasterBanks:
-  - {fileID: 3110234354641342623}
+  - {fileID: 2442108712762181492}
   StringsBanks:
-  - {fileID: -1509728411791281692}
+  - {fileID: -4605411016552114656}
   cacheVersion: 131861
-  cacheTime: 639319014742916453
+  cacheTime: 639319915039534874
   SerializableEventsDict:
   - key: event:/OneShots/Porta
     index: 0
@@ -125,6 +292,30 @@ MonoBehaviour:
     index: 2
   - key: event:/Musica/Trilha
     index: 3
+--- !u!114 &476305385238931701
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Trilha/Intensidade da m\xFAsica"
+  m_EditorClassIdentifier: 
+  Name: "Intensidade da m\xFAsica"
+  StudioPath: 
+  Min: 1
+  Max: 3
+  Default: 1
+  ID:
+    data1: 174557039
+    data2: 3150471816
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &2405372241444903784
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -152,6 +343,52 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 3343
+--- !u!114 &2442108712762181492
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.bank
+  m_EditorClassIdentifier: 
+  Path: FMOD/Desktop/Master.bank
+  Name: Master
+  StudioPath: bank:/Master
+  lastModified: 639319915036760031
+  FileSizes: []
+  Exists: 1
+--- !u!114 &3008842580029922382
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ambiente/Acampamento
+  m_EditorClassIdentifier: 
+  Path: event:/Ambiente/Acampamento
+  Guid:
+    Data1: -27633321
+    Data2: 1273608823
+    Data3: 1356586423
+    Data4: -1736192135
+  Banks:
+  - {fileID: -4747629488114555414}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: -1401805395744648203}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &3110234354641342623
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -225,6 +462,51 @@ MonoBehaviour:
   - "M\xE9dio"
   - Forte
   Exists: 1
+--- !u!114 &7246813476393699809
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Musica.bank
+  m_EditorClassIdentifier: 
+  Path: FMOD/Desktop/Musica.bank
+  Name: Musica
+  StudioPath: bank:/Musica
+  lastModified: 639319915038811425
+  FileSizes: []
+  Exists: 1
+--- !u!114 &7865692746336726059
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/OneShots/UI som
+  m_EditorClassIdentifier: 
+  Path: event:/OneShots/UI som
+  Guid:
+    Data1: 640277621
+    Data2: 1297470437
+    Data3: -1397117048
+    Data4: -2035960112
+  Banks:
+  - {fileID: -157392962115417433}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 3343
 --- !u!114 &8535308519442332548
 MonoBehaviour:
   m_ObjectHideFlags: 0
