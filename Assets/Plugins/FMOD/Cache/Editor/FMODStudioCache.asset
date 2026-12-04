@@ -121,7 +121,7 @@ MonoBehaviour:
   Path: FMOD/Desktop/Ambiente.bank
   Name: Ambiente
   StudioPath: bank:/Ambiente
-  lastModified: 639319915036714905
+  lastModified: 639320027640833474
   FileSizes: []
   Exists: 1
 --- !u!114 &-4605411016552114656
@@ -282,7 +282,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -4605411016552114656}
   cacheVersion: 131861
-  cacheTime: 639320019200052954
+  cacheTime: 639320027640833474
   SerializableEventsDict:
   - key: event:/Ambiente/Acampamento
     index: 0
@@ -382,7 +382,7 @@ MonoBehaviour:
   Banks:
   - {fileID: -4747629488114555414}
   IsStream: 1
-  Is3D: 0
+  Is3D: 1
   IsOneShot: 0
   Parameters:
   - {fileID: -1401805395744648203}
