@@ -10912,11 +10912,11 @@ MonoBehaviour:
     Path: event:/Musica/Trilha
   interactionEvent:
     Guid:
-      Data1: 332838173
-      Data2: 1275114786
-      Data3: 1956196795
-      Data4: 1432092704
-    Path: event:/OneShots/Passos
+      Data1: 640277621
+      Data2: 1297470437
+      Data3: -1397117048
+      Data4: -2035960112
+    Path: event:/OneShots/UI som
   parameterName: "Intensidade da m\xFAsica"
   useLabeledParameter: 0
   initialIntensity: 1
@@ -10942,7 +10942,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
+  m_Size: {x: 0.5, y: 0.5, z: 0.5}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!4 &826114795 stripped
 Transform:

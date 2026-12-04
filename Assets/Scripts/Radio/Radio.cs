@@ -175,9 +175,7 @@ public class Radio : MonoBehaviour
             return;
         }
 
-        int nextIntensity = currentIntensity >= 3
-            ? 1
-            : currentIntensity + 1;
+        int nextIntensity = currentIntensity >= 3 ? 1 : currentIntensity + 1;
 
         if (!SetIntensity(nextIntensity))
             return;
@@ -188,6 +186,8 @@ public class Radio : MonoBehaviour
                 interactionEvent,
                 transform.position
             );
+
+            Debug.Log("SOM UI TOCOU !");
         }
         else
         {
