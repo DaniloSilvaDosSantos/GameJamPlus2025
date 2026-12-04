@@ -3,7 +3,22 @@ guid: defdb30e2e99935459aacad421edf63e
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Wooden.004
+    second: {fileID: 2100000, guid: 7aa91dc1a4a7f4148855b1dffc00b1d1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Wooden.005
+    second: {fileID: 2100000, guid: 7aa91dc1a4a7f4148855b1dffc00b1d1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Wooden.006
+    second: {fileID: 2100000, guid: 7aa91dc1a4a7f4148855b1dffc00b1d1, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

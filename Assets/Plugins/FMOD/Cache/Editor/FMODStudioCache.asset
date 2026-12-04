@@ -47,7 +47,7 @@ MonoBehaviour:
   Banks:
   - {fileID: 7246813476393699809}
   IsStream: 0
-  Is3D: 0
+  Is3D: 1
   IsOneShot: 0
   Parameters:
   - {fileID: 476305385238931701}
@@ -282,15 +282,15 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -4605411016552114656}
   cacheVersion: 131861
-  cacheTime: 639319915039534874
+  cacheTime: 639320019200052954
   SerializableEventsDict:
-  - key: event:/OneShots/Porta
-    index: 0
   - key: event:/Ambiente/Acampamento
-    index: 1
-  - key: event:/OneShots/UI som
-    index: 2
+    index: 0
   - key: event:/Musica/Trilha
+    index: 1
+  - key: event:/OneShots/Passos
+    index: 2
+  - key: event:/OneShots/UI som
     index: 3
 --- !u!114 &476305385238931701
 MonoBehaviour:
@@ -477,7 +477,7 @@ MonoBehaviour:
   Path: FMOD/Desktop/Musica.bank
   Name: Musica
   StudioPath: bank:/Musica
-  lastModified: 639319915038811425
+  lastModified: 639320019200052954
   FileSizes: []
   Exists: 1
 --- !u!114 &7865692746336726059

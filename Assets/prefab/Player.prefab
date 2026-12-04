@@ -262,6 +262,7 @@ GameObject:
   - component: {fileID: 6453437894757663809}
   - component: {fileID: 4993233793372473178}
   - component: {fileID: 1153260734041397592}
+  - component: {fileID: 583493183908983876}
   m_Layer: 7
   m_Name: Player
   m_TagString: Player
@@ -441,6 +442,25 @@ MonoBehaviour:
     - {fileID: 2100000, guid: 399572c991b517b46b34e6b8b1a9d35d, type: 2}
   debugMode: 1
   debugLogInterval: 1
+--- !u!114 &583493183908983876
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2062453684382306504}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a608e0fccdb906940b690d93f04a2c95, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  playerControl: {fileID: 4993233793372473178}
+  playerCamera: {fileID: 2994019392663673641}
+  interactionDistance: 10
+  interactionMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  debugMode: 1
 --- !u!1 &2340811511487881793
 GameObject:
   m_ObjectHideFlags: 0
